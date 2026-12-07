@@ -13,7 +13,6 @@ PROCESS-NAME,tailscaled
 DOMAIN-KEYWORD,plex
 DOMAIN-KEYWORD,oracle
 ## Cloudflare-cn
-DOMAIN-SUFFIX,cloudflare.com
 DOMAIN-SUFFIX,cloudflareinsights.com
 DOMAIN-SUFFIX,cf-ns.com
 DOMAIN-SUFFIX,cf-ns.net
