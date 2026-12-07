@@ -13,7 +13,7 @@ DOMAIN-KEYWORD,yahoo
 DOMAIN-KEYWORD,deepseek
 # 内容：cloudflare
 # 数量：1条
-DOMAIN-KEYWORD,cloudflare.com
+DOMAIN-SUFFIX,cloudflare.com
 # 内容：Spotify
 # 数量：9条
 USER-AGENT,Spotify*
